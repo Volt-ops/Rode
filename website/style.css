@@ -1,0 +1,117 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #0a0e1a;
+    color: #e0e0e0;
+    min-height: 100vh;
+}
+
+nav {
+    background: #111827;
+    padding: 16px 32px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    border-bottom: 1px solid #1f2937;
+}
+
+.logo { font-size: 1.5rem; font-weight: bold; color: #60a5fa; }
+nav span { color: #9ca3af; font-size: 0.9rem; }
+
+.container { max-width: 1200px; margin: 40px auto; padding: 0 24px; }
+
+.upload-section {
+    background: #111827;
+    border: 2px dashed #1f2937;
+    border-radius: 16px;
+    padding: 48px;
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.upload-section h2 { color: #60a5fa; margin-bottom: 8px; }
+.upload-section p { color: #9ca3af; margin-bottom: 24px; }
+.upload-section code {
+    background: #1f2937;
+    padding: 2px 8px;
+    border-radius: 4px;
+    color: #34d399;
+}
+
+.upload-btn {
+    background: #2563eb;
+    color: white;
+    padding: 12px 32px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.2s;
+}
+.upload-btn:hover { background: #1d4ed8; }
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+.card {
+    background: #111827;
+    border-radius: 12px;
+    padding: 24px;
+    text-align: center;
+    border-top: 4px solid #1f2937;
+}
+.card h3 { font-size: 0.85rem; color: #9ca3af; margin-bottom: 12px; }
+.card p { font-size: 2rem; font-weight: bold; }
+.card.total { border-color: #60a5fa; }
+.card.total p { color: #60a5fa; }
+.card.normal { border-color: #34d399; }
+.card.normal p { color: #34d399; }
+.card.threat { border-color: #f87171; }
+.card.threat p { color: #f87171; }
+.card.time { border-color: #fbbf24; }
+.card.time p { color: #fbbf24; font-size: 1rem; margin-top: 8px; }
+
+.charts {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.chart-box {
+    background: #111827;
+    border-radius: 12px;
+    padding: 24px;
+}
+.chart-box h3 { margin-bottom: 16px; color: #e0e0e0; }
+
+.table-section {
+    background: #111827;
+    border-radius: 12px;
+    padding: 24px;
+}
+.table-section h3 { margin-bottom: 16px; color: #f87171; }
+
+table { width: 100%; border-collapse: collapse; }
+th {
+    background: #1f2937;
+    padding: 12px 16px;
+    text-align: left;
+    font-size: 0.85rem;
+    color: #9ca3af;
+}
+td { padding: 12px 16px; border-bottom: 1px solid #1f2937; font-size: 0.9rem; }
+tr:hover td { background: #1f2937; }
+
+.badge {
+    background: #7f1d1d;
+    color: #f87171;
+    padding: 4px 10px;
+    border-radius: 99px;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
