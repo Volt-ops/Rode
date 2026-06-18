@@ -3,7 +3,7 @@ import json
 import argparse
 from datetime import datetime
 from src.model import train_model, predict
-
+from src.visualizer import generate_charts
 def generate_report(df, threats):
     report = {
         "scan_time": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
@@ -35,6 +35,8 @@ def main():
 
     # Generate report
     generate_report(df, threats)
+
+    generate_charts(df)
 
     print("\n✅ Analysis complete!")
 
