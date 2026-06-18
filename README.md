@@ -17,7 +17,7 @@
 
 ---
 
-## 📌 Overview
+## Overview
 
 Rode is an end-to-end cybersecurity analysis tool designed for network security teams and analysts. It ingests raw network log data, applies a trained **Random Forest classifier** to detect anomalous behavior, and delivers actionable intelligence through both a CLI interface and an interactive web dashboard.
 
@@ -25,18 +25,18 @@ This tool simulates a real-world **Security Operations Center (SOC)** workflow:
 Network Logs (CSV) → ML Analysis → Threat Report (JSON) → Visual Dashboard
 ---
 
-## ✨ Features
+## Features
 
-- 🤖 **ML-Powered Detection** — Random Forest classifier trained on network traffic patterns
-- 📥 **CSV Log Ingestion** — accepts standard network log exports from firewalls and SIEM tools
-- 📊 **Automated Visualizations** — generates 4 analytical charts automatically
-- 📄 **JSON Threat Reports** — structured reports ready for integration with other tools
-- 🌐 **Web Dashboard** — interactive dark-themed UI with live charts and threat tables
-- ⚡ **CLI Interface** — simple command-line usage for automation and scripting
+- **ML-Powered Detection** — Random Forest classifier trained on network traffic patterns
+- **CSV Log Ingestion** — accepts standard network log exports from firewalls and SIEM tools
+- **Automated Visualizations** — generates 4 analytical charts automatically
+- **JSON Threat Reports** — structured reports ready for integration with other tools
+- **Web Dashboard** — interactive dark-themed UI with live charts and threat tables
+- **CLI Interface** — simple command-line usage for automation and scripting
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Layer | Technology | Purpose |
 |---|---|---|
@@ -49,14 +49,14 @@ Network Logs (CSV) → ML Analysis → Threat Report (JSON) → Visual Dashboard
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 Rode/
 
-├── 📁 data/
+├── data/
 
 │   └── network_logs.csv         # Input network log data (CSV)
 
-├── 📁 src/
+├── src/
 
 │   ├── model.py                 # ML model — training & prediction
 
@@ -64,7 +64,7 @@ Rode/
 
 │   └── init.py
 
-├── 📁 output/
+├── output/
 
 │   ├── threat_report.json       # Auto-generated threat report
 
@@ -78,7 +78,7 @@ Rode/
 
 │       └── duration_scatter.png
 
-├── 📁 website/
+├── website/
 
 │   ├── index.html               # Dashboard interface
 
@@ -93,7 +93,7 @@ Rode/
 └── README.md
 ---
 
-## ⚙️ Installation
+## Installation
 
 ### Prerequisites
 - Python 3.8+
@@ -122,7 +122,7 @@ pip install -r requirements.txt
 
 ---
 
-## 🚀 Usage
+## Usage
 
 ### Run the threat detector
 ```bash
@@ -133,7 +133,7 @@ python rode.py --input data/network_logs.csv
 
 ---
 
-## 🌐 Web Dashboard
+## Web Dashboard
 
 1. Open `website/index.html` in your browser
 2. Click **Choose JSON File**
@@ -141,14 +141,14 @@ python rode.py --input data/network_logs.csv
 4. Explore your interactive threat intelligence dashboard
 
 ### Dashboard Features
-- 📊 Real-time threat vs normal traffic breakdown
-- 📈 Bytes sent per connection chart
-- 🗂️ Full threat details table with IP addresses
-- 🎯 Total records, threat count and scan time cards
+- Real-time threat vs normal traffic breakdown
+- Bytes sent per connection chart
+- Full threat details table with IP addresses
+- Total records, threat count and scan time cards
 
 ---
 
-## 📊 Input Data Format
+## Input Data Format
 
 Rode accepts CSV files with the following columns:
 
@@ -165,7 +165,7 @@ Rode accepts CSV files with the following columns:
 
 ---
 
-## 🔮 Roadmap
+## Roadmap
 
 - [ ] Real-time log monitoring
 - [ ] Email alerts for critical threats
@@ -175,7 +175,7 @@ Rode accepts CSV files with the following columns:
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **Aaryajith**
 Cybersecurity Data Analysis Intern
@@ -184,7 +184,7 @@ Cybersecurity Data Analysis Intern
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the **MIT License** — free to use, modify and distribute.
 
@@ -192,6 +192,6 @@ This project is licensed under the **MIT License** — free to use, modify and d
 
 <div align="center">
 
-⭐ **If you find this project useful, please consider giving it a star!** ⭐
+**If you find this project useful, please consider giving it a star!**
 
 </div>
