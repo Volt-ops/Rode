@@ -1,5 +1,5 @@
 {
-    "scan_time": "2026-06-18 11:54:24",
+    "scan_time": "2026-06-18 16:42:58",
     "total_records": 10,
     "normal_count": 6,
     "threat_count": 4,
@@ -12,7 +12,9 @@
             "bytes_sent": 99999,
             "bytes_received": 88888,
             "duration": 120.0,
-            "label": "threat"
+            "label": "threat",
+            "protocol_encoded": 1,
+            "ml_prediction": "threat"
         },
         {
             "timestamp": "2024-01-15 10:00:05",
@@ -22,7 +24,9 @@
             "bytes_sent": 75000,
             "bytes_received": 60000,
             "duration": 90.0,
-            "label": "threat"
+            "label": "threat",
+            "protocol_encoded": 1,
+            "ml_prediction": "threat"
         },
         {
             "timestamp": "2024-01-15 10:00:07",
@@ -32,7 +36,9 @@
             "bytes_sent": 50000,
             "bytes_received": 45000,
             "duration": 85.0,
-            "label": "threat"
+            "label": "threat",
+            "protocol_encoded": 1,
+            "ml_prediction": "threat"
         },
         {
             "timestamp": "2024-01-15 10:00:10",
@@ -42,7 +48,9 @@
             "bytes_sent": 88000,
             "bytes_received": 77000,
             "duration": 110.0,
-            "label": "threat"
+            "label": "threat",
+            "protocol_encoded": 1,
+            "ml_prediction": "threat"
         }
     ]
 }
